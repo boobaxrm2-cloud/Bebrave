@@ -1,0 +1,16 @@
+{
+  "name": "bebrave",
+  "version": "1.0.0",
+  "description": "Plataforma de aulas particulares de inglês",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "lokijs": "^1.5.12",
+    "multer": "^2.1.1"
+  }
+}
